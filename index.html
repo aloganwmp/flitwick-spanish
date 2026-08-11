@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Flitwick · Daily Travel Spanish</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header><div class="brand"><span>✦</span><div><p>YOUR TRAVEL SPANISH COMPANION</p><h1>Flitwick</h1></div></div><div class="date" id="date"></div></header>
+    <section class="hero"><div><p>DAILY TRIP</p><h2 id="title"></h2><span>Five fresh phrases, plus three smart reviews.</span></div><button id="start">Start the route →</button></section>
+    <nav><button class="active" data-tab="cards">Flashcards</button><button data-tab="speak">Speak it</button><button data-tab="verbs">Verb lab</button></nav>
+    <section class="panel" id="cards"><div class="heading"><div><p>PHRASE PASSPORT</p><h2>Guess, then reveal</h2></div><strong id="count"></strong></div><div class="stage"><button class="arrow" id="prev">←</button><article class="card" id="card" tabindex="0"><div class="front"><p>ENGLISH</p><h3 id="english"></h3><span>Say the Spanish out loud first.</span><b>Click to reveal</b></div><div class="back"><p>SPANISH</p><h3 id="spanish"></h3><span id="pronounce"></span><small id="tip"></small><button id="listen">🔊 Listen</button><b>Click to hide</b></div></article><button class="arrow" id="next">→</button></div><div class="progress"><i id="bar"></i></div></section>
+    <section class="panel hidden" id="speak"><div class="heading"><div><p>VOICE PRACTICE</p><h2>Say it like you mean it</h2></div></div><div class="practice"><h3 id="speakSpanish"></h3><span id="speakEnglish"></span><div><button id="model">🔊 Model it</button><button class="record" id="record">● Speak now</button></div><aside><p>I HEARD</p><strong id="heard">Your spoken words will appear here.</strong><span id="feedback"></span></aside></div><small>Voice recognition depends on your browser. You can always listen and repeat aloud.</small></section>
+    <section class="panel hidden" id="verbs"><div class="heading"><div><p>DAILY VERB LAB</p><h2 id="verbTitle"></h2></div><strong>Present tense</strong></div><div class="verb"><p id="verbMeaning"></p><div class="grid" id="forms"></div><aside><p>QUICK CHECK</p><strong id="question"></strong><div><input id="answer" placeholder="Type the missing verb"><button id="check">Check</button></div><b id="result"></b></aside></div></section>
+  </main>
+  <footer>Flitwick keeps your passport language-ready.</footer><script src="app.js?v=20260810"></script><script src="verb-reveal.js?v=20260810"></script>
+</body></html>
